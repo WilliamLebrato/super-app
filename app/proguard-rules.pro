@@ -1,0 +1,1 @@
+# Keep SuperApp classes clean
